@@ -1,4 +1,5 @@
-package com.patterns.composite;
+package com.patterns.Composite;
+
 public class Test {
 
     public static void main(String[] args) {

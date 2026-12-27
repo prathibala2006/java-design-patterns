@@ -1,4 +1,4 @@
-package com.patterns.composite;
+package com.patterns.Composite;
 
 public interface Employee {
     void showDetails();

@@ -1,10 +1,10 @@
-package com.patterns.composite;
+package com.patterns.Composite;
 
 import java.util.ArrayList;
 import java.util.List;
 
 
-public class Manager implements Employee{
+public class Manager implements Employee {
 
     private final String name ;
    private final List<Employee>  employees = new ArrayList<>();

@@ -1,6 +1,6 @@
-package com.patterns.composite;
+package com.patterns.Composite;
 
-public class Developer implements  Employee {
+public class Developer implements Employee {
 
     private String name ;
     private String role ;
