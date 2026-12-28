@@ -12,4 +12,11 @@ public class AdvancedRemoteControl extends RemoteControl{
         devices.setVolume(0);
     }
 
+    public void volumeDown(){
+        int volume  = devices.getVolume();
+        if(volume >0){
+            devices.setVolume(volume--);
+        }
+    }
+
 }

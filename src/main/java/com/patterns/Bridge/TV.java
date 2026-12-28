@@ -20,7 +20,12 @@ public class TV implements Devices {
 
     @Override
     public void setVolume(int volume) {
-        if(isOn) {
+        if(isOn ) {
+            if(volume > 100 )
+                volume = 100;
+            else if(volume < 0)
+                volume =0 ;
+
             this.volume = volume;
             System.out.println("Tv volume :" + volume);
         }
